@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--NephroThai or Center-->
+<!--database config-->
+<configs>
+  <location>2</location>
+  <path>D:\14574-01\0020TRTSystem3.4.0.0\Database</path>
+  <filename>0020TRTDatabase.mdb</filename>
+  <centerid>0020</centerid>
+  <centername>พญาไท 3(ชั้น16)</centername>
+</configs>
